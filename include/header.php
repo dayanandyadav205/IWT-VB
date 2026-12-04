@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Header</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
@@ -26,13 +28,17 @@
         </div>
     </header>
 
+    <!-- Toggle Menu -->
+    <input type="checkbox" id="menu">
+    <label for="menu" style="font-size: 30px;">&#9776;</label>
+
     <!-- Navigation Section -->
     <nav>
         <ul>
             <li><a href="/index.php">Home</a></li>
 
             <!-- HTML topic dropdown -->
-            <li class="dropdown"><a href="#">HTML Topics</a>
+            <li class="dropdown"><a href="#">HTML Topics &#9660;</a>
                 <ul class="dropdown-menu">
                     <li><a href="/HTML_Topics/horizontal-navigation.php" target="_blank">Horizontal Navigation</a></li>
                     <li><a href="/HTML_Topics/text_formatting.php" target="_top">Text Formatting</a></li>
@@ -42,14 +48,29 @@
                     <li><a href="/HTML_Topics/table.php">Table</a></li>
                     <li><a href="/HTML_Topics/images.php">Images</a></li>
                     <li><a href="/HTML_Topics/forms.php">Forms</a></li>
-                <li><a href="/HTML_Topics/xhtml.php">XHTML</a></li>
+                    <li><a href="/HTML_Topics/xhtml.php">XHTML</a></li>
+                    <li><a href="/HTML_Topics/meta.php">Meta</a></li>
+                    <li><a href="/HTML_Topics/ch-entities.php">Character Entities</a></li>
                 </ul>
             </li>
 
             <!-- CSS Topic Dropdown -->
-            <li class="dropdown"><a href="#">CSS Topics</a>
+            <li class="dropdown"><a href="#">CSS Topics &#9660;</a>
                 <ul class="dropdown-menu">
                     <li><a href="/CSS_Topics/selectors.html">CSS Selectors</a></li>
+                    <li><a href="/CSS_Topics/colors.php">Colors</a></li>
+                    <li><a href="/CSS_Topics/bgimages.php">Background images</a></li>
+                    <li><a href="/CSS_Topics/fonts & Text.php">Fonts & Text</a></li>
+                    <li><a href="/CSS_Topics/positions.php">CSS Position Properties</a></li>
+                </ul>
+            </li>
+
+            <!-- JS Topic Dropdown -->
+            <li class="dropdown"><a href="#">JS Topics &#9660;</a>
+                <ul class="dropdown-menu">
+                    <li><a href="/JS_Topics/JS-Variables.php">JS Variables</a></li>
+                    <li><a href="/JS_Topics/Js-Functions.php">JS Functions</a></li>
+                    <li><a href="/JS_Topics/JS-conditions.php">JS-conditions</a></li>
                 </ul>
             </li>
 
@@ -58,6 +79,10 @@
             </li>
             <li>
                 <a href="/login.php">Login</a>
+            </li>
+
+            <li>
+                <a href="/contact.php">Contact Us</a>
             </li>
         </ul>
     </nav>

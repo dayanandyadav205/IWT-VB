@@ -3,7 +3,7 @@
     margin: 0;
 }
 
-body{
+body {
     background-color: #F8F9FA;
     color: slategray;
     font-family: sans-serif;
@@ -18,7 +18,10 @@ header {
     justify-content: space-between;
     background-color: #060845;
     color: white;
+    font-style: italic;
+    padding: 20px;
 }
+
 
 header img {
     border-radius: 50%;
@@ -26,38 +29,59 @@ header img {
     height: 100px;
 }
 
-nav ul {
-    display: flex;
-    /* padding: 40px; */
-    background-color: #060845;
-
+/* Toggle Menu  */
+#menu {
+    display: none;
 }
 
+label[for="menu"] {
+    display: none;
+}
+
+/* Navigation Menu Starts */
+nav {
+    background-color: #0B3C5D;
+    /* padding: 20px; */
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    padding: 20px;
+}
+
+nav ul li {
+    padding: 10px;
+}
+
+
 nav ul a {
+    padding: 20px;
     color: white;
-    text-decoration: none;
+    text-decoration: none
 }
 
 nav ul a:hover {
     background-color: #06B6D4;
 }
 
-nav ul li {
-    display: flex;
-    padding: 10px;
-}
 
-nav ul .dropdown {
+.dropdown {
     display: inline-block;
     position: relative;
 }
 
-nav ul .dropdown-menu {
+.dropdown-menu {
     display: none;
     position: absolute;
+    width: 250%;
+    background-color: navy;
 }
 
-nav ul .dropdown:hover .dropdown-menu {
+
+.dropdown:hover .dropdown-menu {
     display: block;
 }
 
@@ -65,10 +89,40 @@ nav ul .dropdown:hover .dropdown-menu {
     display: flex;
 }
 
+aside {
+    flex: 30%;
+    /* padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px; */
+
+    padding: 20px;
+
+    /* border-top: 5px solid red;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+    border-right: 5px solid white; */
+    border: 5px solid yellow;
+    /* margin-top: 50px;
+margin-bottom: 50px;
+margin-right: 50px;
+margin-left: 50px; */
+
+    /* margin: 50px; */
+}
+
 aside .myintro {
     background-color: #060845;
     color: white;
+    text-align: justify;
+    border: 2px solid red;
+    padding: inherit;
+}
+
+.myImg {
     text-align: center;
+    background-color: #060845;
+    color: white;
     border: 2px solid white;
     padding: 20px;
 }
@@ -78,6 +132,35 @@ aside img {
     width: 100px;
     height: 100px;
 
+}
+
+.noteBtn {
+    width: 200px;
+    height: 50px;
+    background-color: orange;
+    border-radius: 40%;
+    margin-left: 900px;
+    position: fixed;
+    top: 10;
+    font-size: 20px;
+}
+
+.noteBtn a {
+    color: white;
+}
+
+.parent {
+    position: relative;
+}
+
+.child {
+    position: absolute;
+    background-color: red;
+    color: white;
+    /* font-size: 30px; */
+    margin-left: 1080px;
+    border-radius: 50%;
+    margin-top: -40px;
 }
 
 main .iwt5 {
@@ -112,7 +195,8 @@ footer p {
 
 @media(max-width:768px) {
     body {
-        font-size: 70%;
+        /* font-size: 100%; */
+        font-family: monospace;
     }
 
     body img {
@@ -125,9 +209,23 @@ footer p {
         flex-direction: column;
         align-items: center;
         line-height: 30px;
+
+    }
+
+    /* Toggle Menu  */
+    /* #menu {
+        display: block;
+    } */
+
+    label[for="menu"] {
+        display: block;
     }
 
     nav {
+        display: none;
+    }
+
+    #menu:checked~nav {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -166,10 +264,10 @@ footer p {
         color: black;
     }
 
-.Aside-Main{
-    display: block;
-    /* flex-direction: column; */
-}
+    .Aside-Main {
+        display: block;
+        /* flex-direction: column; */
+    }
 
     footer {
         text-align: center;

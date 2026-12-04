@@ -12,11 +12,11 @@ include 'connection.php';
     <link rel="stylesheet" href="/style.css">
     <style>
         fieldset {
-            width: 50%;
+            width: 40%;
             padding: 20px;
         }
 
-        input {
+        input, p {
             font-size: 30px;
         }
     </style>
@@ -41,6 +41,7 @@ include 'connection.php';
             <br><br><input type="password" name="password" id="pwd" placeholder="Password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*\W).{8,}"
                 title="Must contain at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character." required>
             <button type="button" onclick="showpwd()">&#128065;</button><br />
+            <button></button>
 
             <br><br><input type="password" name="cpassword" placeholder="Confirm Password" required>
 
@@ -48,6 +49,8 @@ include 'connection.php';
 
         </form>
     </fieldset>
+
+    <p>My Para</p>
 
     <?php include './include/footer.php'; ?>
 
