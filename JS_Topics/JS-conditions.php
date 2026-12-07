@@ -10,7 +10,7 @@
 <body>
     <main>
         <h1>JS-conditions</h1>
-        <!-- <h2>If Condition</h2>
+        <h2>If, If....Else & Nested IF....Else Condition</h2>
 
         <div class="quizContainer">
             <h4>Q.1 What is 7+2?</h4>
@@ -106,69 +106,61 @@
             } else {
                 unAnswered++;
             }
-
             document.getElementById('displayScore').innerHTML = "Your Score: " + score;
-
             document.getElementById('dispWrongAnswers').innerHTML = "Your Wrong Answers: " + wrongAnswer;
-
             document.getElementById('displayUnanswered').innerHTML = "UnAnswered: " + unAnswered;
-
             percentage = score / 4 * 100;
             document.getElementById('displayPercentage').innerHTML = "Your percentage: " + percentage + "%";
         }
-    </script> -->
+    </script>
 
-        <h2>Switch case</h2>
-        <div>
-            <input type="number" name="" id="num1" placeholder="Enter the value of First No.">
-            <br /><br />
-            <input type="number" name="" id="num2" placeholder="Enter the value of Second No.">
-            <br /><br />
-            <select name="" id="operator">
-                <option value="+">+ (add)</option>
-                <option value="-">- (sub)</option>
-                <option value="*">+ (multi)</option>
-                <option value="/">+ (div)</option>
-            </select>
+    <h2>Switch case</h2>
+    <div>
+        <input type="number" name="" id="num1" placeholder="Enter the value of First No.">
+        <br /><br />
+        <input type="number" name="" id="num2" placeholder="Enter the value of Second No.">
+        <br /><br />
+        <select name="" id="operator">
+            <option value="+">+ (add)</option>
+            <option value="-">- (sub)</option>
+            <option value="*">+ (multi)</option>
+            <option value="/">+ (div)</option>
+        </select>
 
-            <br />
+        <br />
 
-            <p id="result"></p>
+        <p id="result"></p>
 
-            <button onclick="calulateTotal()">Calculate Total</button>
-            <br />
-        </div>
+        <button onclick="calulateTotal()">Calculate Total</button>
+        <br />
+    </div>
 
-        <script>
-            function calulateTotal() {
-                let num1 =parseFloat(document.getElementById('num1').value);
-                let num2 =parseFloat(document.getElementById('num2').value);
-                let oprator = document.getElementById('operator').value;
-                let result = 0;
-                switch (oprator) {
-                    case "+":
-                        result = num1 + num2;
-                        break;
+    <script>
+        function calulateTotal() {
+            let num1 = parseFloat(document.getElementById('num1').value);
+            let num2 = parseFloat(document.getElementById('num2').value);
+            let oprator = document.getElementById('operator').value;
+            let result = 0;
+            switch (oprator) {
+                case "+":
+                    result = num1 + num2;
+                    break;
 
-                        case "-":
-                        result = num1 - num2;
-                        break;
+                case "-":
+                    result = num1 - num2;
+                    break;
 
-                        case "*":
-                        result = num1 * num2;
-                        break;
+                case "*":
+                    result = num1 * num2;
+                    break;
 
-                        case "/":
-                        result = num1 / num2;
-                        break;
-                }
-
-                document.getElementById('result').innerHTML = +result;
-
-
-
+                case "/":
+                    result = num1 / num2;
+                    break;
             }
-        </script>
+            document.getElementById('result').innerHTML = +result;
+        }
+    </script>
 </body>
 
 </html>
