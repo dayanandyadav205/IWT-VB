@@ -10,7 +10,7 @@
 <body>
     <main>
         <h1>JS-conditions</h1>
-        <h2>If Condition</h2>
+        <!-- <h2>If Condition</h2>
 
         <div class="quizContainer">
             <h4>Q.1 What is 7+2?</h4>
@@ -48,6 +48,7 @@
 
             <p id="displayScore">Score: </p>
             <p id="dispWrongAnswers">Wrong Answers: </p>
+            <p id="displayUnanswered">UnAnswered: </p>
             <p id="displayPercentage">Percentage: </p>
             <button onclick="getScore()">Get Your Score</button>
 
@@ -59,46 +60,115 @@
             let score = 0;
             let percentage = 0;
             let wrongAnswer = 0;
+            let unAnswered = 0;
 
             // for Question 1
-            if(document.querySelector('input[name="q1"]:checked')) {
+            if (document.querySelector('input[name="q1"]:checked')) {
                 if (document.getElementById('correctAnsQ1').checked) {
                     score++;
                 } else {
                     wrongAnswer++;
                 }
+            } else {
+                unAnswered++;
             }
 
+
             // for Question 2
-            if (document.getElementById('correctAnsQ2').checked) {
-                score++;
-            }else {
-                wrongAnswer++;
+            if (document.querySelector('input[name="q2"]:checked')) {
+                if (document.getElementById('correctAnsQ2').checked) {
+                    score++;
+                } else {
+                    wrongAnswer++;
+                }
+            } else {
+                unAnswered++;
             }
 
             // for Question 3
-            if (document.getElementById('correctAnsQ3').checked) {
-                score++;
-            }else {
-                wrongAnswer++;
+            if (document.querySelector('input[name="q3"]:checked')) {
+                if (document.getElementById('correctAnsQ3').checked) {
+                    score++;
+                } else {
+                    wrongAnswer++;
+                }
+            } else {
+                unAnswered++;
             }
 
             // for Question 4
-            if (document.getElementById('correctAnsQ4').checked) {
-                score++;
-            }else {
-                wrongAnswer++;
+            if (document.querySelector('input[name="q4"]:checked')) {
+                if (document.getElementById('correctAnsQ4').checked) {
+                    score++;
+                } else {
+                    wrongAnswer++;
+                }
+            } else {
+                unAnswered++;
             }
 
             document.getElementById('displayScore').innerHTML = "Your Score: " + score;
 
-             document.getElementById('dispWrongAnswers').innerHTML = "Your Wrong Answers: " + wrongAnswer;
-            
-            
+            document.getElementById('dispWrongAnswers').innerHTML = "Your Wrong Answers: " + wrongAnswer;
+
+            document.getElementById('displayUnanswered').innerHTML = "UnAnswered: " + unAnswered;
+
             percentage = score / 4 * 100;
             document.getElementById('displayPercentage').innerHTML = "Your percentage: " + percentage + "%";
         }
-    </script>
+    </script> -->
+
+        <h2>Switch case</h2>
+        <div>
+            <input type="number" name="" id="num1" placeholder="Enter the value of First No.">
+            <br /><br />
+            <input type="number" name="" id="num2" placeholder="Enter the value of Second No.">
+            <br /><br />
+            <select name="" id="operator">
+                <option value="+">+ (add)</option>
+                <option value="-">- (sub)</option>
+                <option value="*">+ (multi)</option>
+                <option value="/">+ (div)</option>
+            </select>
+
+            <br />
+
+            <p id="result"></p>
+
+            <button onclick="calulateTotal()">Calculate Total</button>
+            <br />
+        </div>
+
+        <script>
+            function calulateTotal() {
+                let num1 =parseFloat(document.getElementById('num1').value);
+                let num2 =parseFloat(document.getElementById('num2').value);
+                let oprator = document.getElementById('operator').value;
+                let result = 0;
+                switch (oprator) {
+                    case "+":
+                        result = num1 + num2;
+                        break;
+
+                        case "-":
+                        result = num1 - num2;
+                        break;
+
+                        case "*":
+                        result = num1 * num2;
+                        break;
+
+                        case "/":
+                        result = num1 / num2;
+                        break;
+                }
+
+                document.getElementById('result').innerHTML = +result;
+
+
+
+            }
+        </script>
 </body>
 
 </html>
