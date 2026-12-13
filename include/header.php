@@ -71,8 +71,15 @@
                     <li><a href="/JS_Topics/JS-Variables.php">JS Variables</a></li>
                     <li><a href="/JS_Topics/Js-Functions.php">JS Functions</a></li>
                     <li><a href="/JS_Topics/JS-conditions.php">JS-conditions</a></li>
+                    <li><a href="/JS_Topics/js-loops.php">JS Loops</a></li>
+                    <li><a href="/JS_Topics/dom-manipulation.php">DOM Manipulation</a></li>
+                    <li><a href="/JS_Topics/validation.php">Validation</a></li>
+                    <li><a href="/JS_Topics/DHTML.php">DHTML</a></li>
+                    <li><a href="/JS_Topics/events.php">Events</a></li>
                 </ul>
             </li>
+
+            <li class="dropdown"><a href="/XML-application/books.php">Book Details</a></li>
 
             <li>
                 <a href="/signup.php">Sign Up</a>
