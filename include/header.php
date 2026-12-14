@@ -4,96 +4,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Header</title>
-    <!-- <link rel="stylesheet" href="style.css"> -->
+    <bookname>Document</bookname>
     <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
-    <!-- Header Section -->
+    <!-- This is header section -->
     <header>
         <div>
-            <img src="\images\iwt5logo.png" alt="IWT5 Logo">
+            <img src="/images/logo.png" alt="IWT Logo">
         </div>
 
         <div>
             <h1>Internet & Web Technology</h1>
-            <h2>B.Tech CSE</h2>
+            <h2>B Tech CSE</h2>
             <h3>Semester V</h3>
-            <h4>Section B</h4>
+            <h4>Section A</h4>
         </div>
 
-        <div>
-            <img src="images/nba.png" alt="NBA Logo">
-        </div>
+        <div></div>
     </header>
 
-    <!-- Toggle Menu -->
     <input type="checkbox" id="menu">
-    <label for="menu" style="font-size: 30px;">&#9776;</label>
-
-    <!-- Navigation Section -->
+    <label for="menu" style="font-size: 30px;">&#9776; Menu</label>
+    <!-- Desktop view navigation -->
     <nav>
         <ul>
-            <li><a href="/index.php">Home</a></li>
-
-            <!-- HTML topic dropdown -->
+            <li><a href="/index.php">HOME</a></li>
             <li class="dropdown"><a href="#">HTML Topics &#9660;</a>
                 <ul class="dropdown-menu">
-                    <li><a href="/HTML_Topics/horizontal-navigation.php" target="_blank">Horizontal Navigation</a></li>
-                    <li><a href="/HTML_Topics/text_formatting.php" target="_top">Text Formatting</a></li>
-                    <li><a href="/HTML_Topics/fonts.php">Fonts</a></li>
-                    <li><a href="/HTML_Topics/color.php">Color</a></li>
-                    <li><a href="/HTML_Topics/list.php">List</a></li>
-                    <li><a href="/HTML_Topics/table.php">Table</a></li>
+                    <li><a href="/HTML_Topics\HTML_text_formatting.php" target="_top">HTML Text Formatting</a></li>
+                    <li><a href="/HTML_Topics\HTML_fonts.php">Fonts</a></li>
+                    <li><a href="/HTML_Topics\colors.php">Colors</a></li>
+                    <li><a href="/HTML_Topics\hyperlinks.php">Hyperlinks</a></li>
+                    <li><a href="/HTML_Topics\lists.php">Lists</a></li>
+                    <li><a href="/HTML_Topics/table.php">Tables</a></li>
                     <li><a href="/HTML_Topics/images.php">Images</a></li>
                     <li><a href="/HTML_Topics/forms.php">Forms</a></li>
-                    <li><a href="/HTML_Topics/xhtml.php">XHTML</a></li>
-                    <li><a href="/HTML_Topics/meta.php">Meta</a></li>
-                    <li><a href="/HTML_Topics/ch-entities.php">Character Entities</a></li>
+                    <li><a href="/HTML_Topics/XHTML.php">XHTML</a></li>
+                    <li><a href="/HTML_Topics/meta.php">Meta tags</a></li>
+                    <li><a href="/HTML_Topics/character-entities.php">Character Entities</a></li>
+                    <li><a href="/HTML_Topics/iframe.php">Iframe/Frameset</a></li>
+                    <li><a href="/HTML_Topics/website-structure.php">Website Structure</a></li>
+                    <li><a href="/HTML_Topics/browser-architecture.php">Web Browser Architecture</a></li>
                 </ul>
             </li>
-
-            <!-- CSS Topic Dropdown -->
             <li class="dropdown"><a href="#">CSS Topics &#9660;</a>
                 <ul class="dropdown-menu">
-                    <li><a href="/CSS_Topics/selectors.html">CSS Selectors</a></li>
-                    <li><a href="/CSS_Topics/colors.php">Colors</a></li>
-                    <li><a href="/CSS_Topics/bgimages.php">Background images</a></li>
-                    <li><a href="/CSS_Topics/fonts & Text.php">Fonts & Text</a></li>
-                    <li><a href="/CSS_Topics/positions.php">CSS Position Properties</a></li>
+                    <li><a href="/CSS_topics/selectors.php">CSS Selectors</a></li>
+                    <li><a href="/CSS_topics/bgimages.php">Background images</a></li>
+                    <li><a href="/CSS_topics/colors.php">Colours and properties</a></li>
+                    <li><a href="/CSS_topics/fonts.php">Font properties and text formatting</a></li>
+                    <li><a href="/CSS_topics/borderbox.php">Borders and Boxes</a></li>
+                    <li><a href="/CSS_topics/positions.php">CSS The position Property</a></li>
                 </ul>
             </li>
 
-            <!-- JS Topic Dropdown -->
+
             <li class="dropdown"><a href="#">JS Topics &#9660;</a>
                 <ul class="dropdown-menu">
-                    <li><a href="/JS_Topics/JS-Variables.php">JS Variables</a></li>
-                    <li><a href="/JS_Topics/Js-Functions.php">JS Functions</a></li>
-                    <li><a href="/JS_Topics/JS-conditions.php">JS-conditions</a></li>
-                    <li><a href="/JS_Topics/js-loops.php">JS Loops</a></li>
-                    <li><a href="/JS_Topics/dom-manipulation.php">DOM Manipulation</a></li>
-                    <li><a href="/JS_Topics/validation.php">Validation</a></li>
+                    <li><a href="/JS_Topics/JS-Intro.php">JS Introduction</a></li>
+                    <li><a href="/JS_Topics/JS-variables.php">JS Variables</a></li>
+                    <li><a href="/JS_Topics/JS-conditions.php">JS Conditions</a></li>
+                    <li><a href="/JS_Topics/JS-loops.php">JS Loops</a></li>
+                    <li><a href="/JS_Topics/JS-Objects.php">JS-Objects</a></li>
+                    <li><a href="/JS_Topics/DOM_manipulation.php">DOM Manipulation</a></li>
+                    <li><a href="/JS_Topics/form-validation.php">Form Validation</a></li>
                     <li><a href="/JS_Topics/DHTML.php">DHTML</a></li>
-                    <li><a href="/JS_Topics/events.php">Events</a></li>
+                    <li><a href="/JS_Topics/events.php">JS Events</a></li>
                 </ul>
             </li>
 
-            <li class="dropdown"><a href="/XML-application/books.php">Book Details</a></li>
 
-            <li>
-                <a href="/signup.php">Sign Up</a>
-            </li>
-            <li>
-                <a href="/login.php">Login</a>
+            <li class="dropdown"><a href="#">XML &#9660;</a>
+                <ul class="dropdown-menu">
+                    <li><a href="/IWT_XML_Code/index.php">XML application</a></li>
+
+                </ul>
             </li>
 
-            <li>
-                <a href="/contact.php">Contact Us</a>
+            <li class="dropdown"><a href="#">PHP Topics &#9660;</a>
+                <ul class="dropdown-menu">
+                    <li><a href="/PHP_Topics/Simple_Program.php">Simple Program</a></li>
+                    <li>................................................</li>
+                    <li><a href="/PHP_Topics/decisions_if.php">if Conditions</a></li>
+                    <li><a href="/PHP_Topics/decisions_if_else.php">if...else Conditions</a></li>
+                    <li><a href="/PHP_Topics/decisions_if_else_if.php">if...else...if Conditions</a></li>
+                    <li><a href="/PHP_Topics/decisions_switch_case.php">switch case Conditions</a></li>
+                    <li>................................................</li>
+                    <li><a href="/PHP_Topics/loops_for.php">For Loop</a></li>
+                    <li><a href="/PHP_Topics/loops_foreach.php">Foreach Loop</a></li>
+                    <li><a href="/PHP_Topics/loops_while.php">While Loop</a></li>
+                    <li><a href="/PHP_Topics/loop_doWhile.php">Do While Loop</a></li>
+                    <li>................................................</li>
+                    <li><a href="/PHP_Topics/arrays.php">Arrays</a></li>
+                    <li>................................................</li>
+                    <li><a href="/PHP_Topics/functions.php">Functions</a></li>
+
             </li>
         </ul>
-    </nav>
+        </li>
 
+
+        <li>
+            <a href="/signup.php">Sign Up</a>
+        </li>
+
+
+        <li>
+            <a href="/signup.php">Sign Up</a>
+        </li>
+
+        <li>
+            <a href="/login.php">Login</a>
+        </li>
+
+        <li>
+            <a href="/contact.php">Contact Us</a>
+        </li>
+        </ul>
+
+    </nav>
 </body>
 
 </html>
