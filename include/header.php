@@ -1,3 +1,10 @@
+<?php
+// Start session safely if not already started on the parent page
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,25 +13,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <bookname>Document</bookname>
     <link rel="stylesheet" href="/css/style.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
-
 </head>
 
 <body>
     <!-- This is header section -->
     <header>
         <div>
-            <img src="/images/logo.png" alt="IWT Logo">
+            <img src="/images/iwt5.jpg" alt="IWT Logo">
         </div>
 
         <div>
             <h1>Internet & Web Technology</h1>
             <h2>B Tech CSE</h2>
             <h3>Semester V</h3>
-            <h4>Section A</h4>
+            <h4>Section B</h4>
         </div>
 
         <div></div>
@@ -91,38 +93,36 @@
             <li class="dropdown"><a href="#">PHP Topics &#9660;</a>
                 <ul class="dropdown-menu">
                     <li><a href="/PHP_Topics/Simple_Program.php">Simple Program</a></li>
-                    <li>................................................</li>
                     <li><a href="/PHP_Topics/decisions_if.php">if Conditions</a></li>
                     <li><a href="/PHP_Topics/decisions_if_else.php">if...else Conditions</a></li>
                     <li><a href="/PHP_Topics/decisions_if_else_if.php">if...else...if Conditions</a></li>
                     <li><a href="/PHP_Topics/decisions_switch_case.php">switch case Conditions</a></li>
-                    <li>................................................</li>
                     <li><a href="/PHP_Topics/loops_for.php">For Loop</a></li>
                     <li><a href="/PHP_Topics/loops_foreach.php">Foreach Loop</a></li>
                     <li><a href="/PHP_Topics/loops_while.php">While Loop</a></li>
                     <li><a href="/PHP_Topics/loop_doWhile.php">Do While Loop</a></li>
-                    <li>................................................</li>
                     <li><a href="/PHP_Topics/arrays.php">Arrays</a></li>
-                    <li>................................................</li>
                     <li><a href="/PHP_Topics/functions.php">Functions</a></li>
+                    <li><a href="/PHP_Topics/browser_control.php">Browser Control</a></li>
+                    <li><a href="/PHP_Topics/browser_detection.php">Browser Detection</a></li>
+                    <li><a href="/PHP_Topics/strings.php">Strings</a></li>
+                    <li><a href="/PHP_Topics/form-handling.php">Form Handling</a></li>
+                    <li><a href="/PHP_Topics/file-handling.php">File Handling</a></li>
+                    <li><a href="/PHP_Topics/cookies.php">Cookies</a></li>
+                    <li><a href="/PHP_Topics/oop.php">OOP with PHP</a></li>
 
             </li>
         </ul>
         </li>
 
-
-        <li>
-            <a href="/signup.php">Sign Up</a>
-        </li>
-
-
-        <li>
-            <a href="/signup.php">Sign Up</a>
-        </li>
-
-        <li>
-            <a href="/login.php">Login</a>
-        </li>
+        <!-- Dynamic Auth Links -->
+        <?php if (isset($_SESSION['email'])): ?>
+            <li><a href="/dashboard.php">Dashboard</a></li>
+            <li><a href="/logout.php">Logout</a></li>
+        <?php else: ?>
+            <li><a href="/signup.php">Sign Up</a></li>
+            <li><a href="/login.php">Login</a></li>
+        <?php endif; ?>
 
         <li>
             <a href="/contact.php">Contact Us</a>

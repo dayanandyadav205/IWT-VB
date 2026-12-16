@@ -3,6 +3,22 @@ include 'connection.php';
 
 session_start();
 
+if (isset($_POST['login'])) {
+    $email = $_POST['email'];
+    $password = $_POST['password'];
+
+    $query = "SELECT * FROM signup WHERE email='$email' AND password='$password'";
+    $result = mysqli_query($conn, $query);
+
+    if (mysqli_num_rows($result) > 0) {
+        echo "Login successful";
+        $_SESSION['email'] = $email;
+        header('Location: dashboard.php');
+        exit();
+    } else {
+        echo "Invalid email or password";
+    }
+}
 ?>
 
 <!DOCTYPE html>
@@ -12,7 +28,6 @@ session_start();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
     <style>
         fieldset {
             width: 50%;
@@ -47,20 +62,5 @@ session_start();
 </html>
 
 <?php
-if (isset($_POST['login'])) {
-    $email = $_POST['email'];
-    $password = $_POST['password'];
 
-    $query = "SELECT * FROM signup WHERE email='$email' AND password='$password'";
-    $result = mysqli_query($conn, $query);
-
-    if (mysqli_num_rows($result) > 0) {
-        echo "Login successful";
-        $_SESSION['email'] = $email;
-        header('location: dashboard.php');
-        exit();
-    } else {
-        echo "Invalid email or password";
-    }
-}
 ?>

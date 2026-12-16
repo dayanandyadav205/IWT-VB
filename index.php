@@ -19,7 +19,6 @@ Devi Group of Institutions (CDGI) in Indore, India.">
     <!-- <meta http-equiv="refresh" content="3"> -->
 
     <title>Home</title>
-    <!-- <link rel="stylesheet" href="csstyle.css"> -->
 </head>
 
 <body>
