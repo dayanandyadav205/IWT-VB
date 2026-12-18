@@ -2,7 +2,7 @@
 $hostname = 'localhost';
 $user = 'root';
 $password = '12345';
-$database = 'iwt-class';
+$database = 'iwt-5b';
 
 $conn = mysqli_connect($hostname, $user, $password, $database);
 
