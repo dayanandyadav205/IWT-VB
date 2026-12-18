@@ -35,31 +35,6 @@ include '../HTML_Topics/forms.php';
         </form>
     </fieldset>
 
-
-    <!-- <fieldset>
-        <legend>Sign Up Form</legend>
-
-        <table>
-            <form action="" method="post" name="f1">
-                <tr>
-                    <td><input type="text" name="fname" placeholder="First Name" required></td>
-                </tr>
-
-                <tr>
-                    <td>          <input type="text" name="lname" placeholder="Last Name" required></td>
-                </tr>
-      
-           <tr>
-            <td> <input type="submit" name="register" value="Register"></td>
-           </tr>
-              
-
-            </form>
-        </table>
-    </fieldset> -->
-
-
-
     <?php include '../include/footer.php'; ?>
 
 </body>

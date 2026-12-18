@@ -6,6 +6,7 @@
     <title>Fonts</title>
 </head>
 <body>
+    <?php include '../include/header.php';?>
 
     <h1 style="font-family: 'Courier New', Courier, monospace;">Font1</h1>
     <h1 style="font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Font2</h1>

@@ -4,7 +4,7 @@
 }
 
 body {
-    background-color: #F8F9FA;
+    /* background-color: #F8F9FA; */
     color: slategray;
     font-family: sans-serif;
 }
@@ -94,19 +94,12 @@ aside {
     padding-left: 20px;
     padding-right: 20px;
     padding-bottom: 20px; */
-
     padding: 20px;
-
     /* border-top: 5px solid red;
     border-bottom: 5px solid green;
     border-left: 5px solid blue;
     border-right: 5px solid white; */
-    border: 5px solid yellow;
-    /* margin-top: 50px;
-margin-bottom: 50px;
-margin-right: 50px;
-margin-left: 50px; */
-
+    border: 5px solid white;
     /* margin: 50px; */
 }
 
@@ -193,10 +186,7 @@ footer p {
 /* Responsive Layout for Mobiles/tablets */
 
 @media(max-width:768px) {
-    body {
-        font-family: monospace;
-    }
-
+    
     body img {
         width: 20%;
         height: 20%;
@@ -209,11 +199,6 @@ footer p {
         line-height: 30px;
 
     }
-
-    /* Toggle Menu  */
-    /* #menu {
-        display: block;
-    } */
 
     label[for="menu"] {
         display: block;

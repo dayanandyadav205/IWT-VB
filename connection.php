@@ -1,15 +1,13 @@
 <?php 
 $hostname = 'localhost';
 $user = 'root';
-$password = '';
-$database = 'iwt-vb';
+$password = '12345';
+$database = 'iwt-class';
 
 $conn = mysqli_connect($hostname, $user, $password, $database);
 
 if($conn){
-    echo 'Connection OK';
+    // echo 'Connection OK';
 }else{
     echo 'Connection failed';
 }
-
-?>

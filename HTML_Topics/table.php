@@ -21,6 +21,8 @@
 </head>
 
 <body>
+        <?php include '../include/header.php';?>
+
     <h1>HTML Table</h1>
     <table>
         <tr>

@@ -1,8 +1,9 @@
 <?php
-// Start session safely if not already started on the parent page
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
-}
+error_reporting(0);
+
+session_start();
+
+$email = $_SESSION['email'];
 ?>
 
 <!DOCTYPE html>
@@ -11,12 +12,14 @@ if (session_status() === PHP_SESSION_NONE) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>Document</bookname>
     <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
     <!-- This is header section -->
+    <div style="width: 100%; text-align: right;">
+        <?php echo $_SESSION['email']; ?></h1>
+    </div>
     <header>
         <div>
             <img src="/images/iwt5.jpg" alt="IWT Logo">
@@ -40,11 +43,11 @@ if (session_status() === PHP_SESSION_NONE) {
             <li><a href="/index.php">HOME</a></li>
             <li class="dropdown"><a href="#">HTML Topics &#9660;</a>
                 <ul class="dropdown-menu">
-                    <li><a href="/HTML_Topics\HTML_text_formatting.php" target="_top">HTML Text Formatting</a></li>
-                    <li><a href="/HTML_Topics\HTML_fonts.php">Fonts</a></li>
-                    <li><a href="/HTML_Topics\colors.php">Colors</a></li>
-                    <li><a href="/HTML_Topics\hyperlinks.php">Hyperlinks</a></li>
-                    <li><a href="/HTML_Topics\lists.php">Lists</a></li>
+                    <li><a href="/HTML_Topics/text_formatting.php" target="_top">HTML Text Formatting</a></li>
+                    <li><a href="/HTML_Topics/fonts.php">Fonts</a></li>
+                    <li><a href="/HTML_Topics/colors.php">Colors</a></li>
+                    <li><a href="/HTML_Topics/hyperlinks.php">Hyperlinks</a></li>
+                    <li><a href="/HTML_Topics/lists.php">Lists</a></li>
                     <li><a href="/HTML_Topics/table.php">Tables</a></li>
                     <li><a href="/HTML_Topics/images.php">Images</a></li>
                     <li><a href="/HTML_Topics/forms.php">Forms</a></li>

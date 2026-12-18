@@ -17,7 +17,6 @@ Devi Group of Institutions (CDGI) in Indore, India.">
 
     <!-- !-- Refresh document every 30 seconds: -->
     <!-- <meta http-equiv="refresh" content="3"> -->
-
     <title>Home</title>
 </head>
 
@@ -50,7 +49,7 @@ Devi Group of Institutions (CDGI) in Indore, India.">
             </div>
             <div class="iwt5">
                 <img src="images/nba.png" alt="CDGI Image">
-                <h1>IWTdfggdfhdfhdfh</h1>
+                <h1>IWT5</h1>
                 <p>
                     IWT5 is an educational web development and programming resource platform created by Dayanand Yadav,
                     an
