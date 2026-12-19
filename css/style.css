@@ -4,11 +4,9 @@
 }
 
 body {
-    /* background-color: #F8F9FA; */
-    color: slategray;
-    font-family: sans-serif;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
 }
-
 
 header {
     display: flex;
@@ -186,7 +184,7 @@ footer p {
 /* Responsive Layout for Mobiles/tablets */
 
 @media(max-width:768px) {
-    
+
     body img {
         width: 20%;
         height: 20%;
