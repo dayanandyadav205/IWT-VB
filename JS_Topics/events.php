@@ -4,10 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Events</title>
 </head>
 
 <body>
+    <?php include '../include/header.php';?>
+
     <h1>Events</h1>
 
     <h2>Mouse Event</h2>
@@ -98,7 +100,7 @@
         // blur event to reset the styling when leaving the field
         function resetField(element) {
             element.style.backgroundColor = "";
-            
+
         }
 
         function chkpwd() {

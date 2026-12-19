@@ -8,6 +8,8 @@
 </head>
 
 <body>
+    <?php include '../include/header.php'; ?>
+<main>
     <h1>JS Loops</h1>
     <h2>for loop</h2>
 
@@ -77,6 +79,8 @@
 
         }
     </script>
+
+    </main>
 </body>
 
 </html>

@@ -5,26 +5,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>XHTML</title>
-    <link rel="stylesheet" href="/style.css">
 </head>
 
 <body>
-    <?php include  '../include/header.php'; ?>
-    <h1>XHTML</h1>
+    <?php include '../include/header.php'; ?>
+   
+        <h1>XHTML</h1>
+        <pre>
+        XHTML stands for EXtensible HyperText Markup Language
+        XHTML is a stricter, more XML-based version of HTML
+        XHTML is HTML defined as an XML application
+        XHTML is supported by all major browsers
+    </pre>
 
-    correct
-    <p><b><i>My Para</i></b></p>
 
-    Wrong
-    <p><b><i>My Para</b></i></p>
+        </div>
 
-    <br />
-    <br />
-    <p>ABC</p>
+        <img src="/images/xhtml1.jpg" alt="xhtml1">
+        <br/><img src="/images/xhtml2.jpg" alt="xhtml2">
+        <br/><img src="/images/xhtml3.jpg" alt="xhtml3">
+        <br/><img src="/images/xhtml4.jpg" alt="xhtml4">
+        <br/><img src="/images/xhtml5.jpg" alt="xhtml5">
+        <br><img src="/images/xhtml6.jpg" alt="xhtml6">
 
-    <input type="checkbox" name="" id="" checked="checked">
 
-    <input type="checkbox" name="" id="" checked>
+
+    <?php include '../include/footer.php'; ?>
 
 </body>
 

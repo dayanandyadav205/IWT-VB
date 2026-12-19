@@ -8,6 +8,8 @@
 </head>
 
 <body>
+    <?php include '../include/header.php'; ?>
+
     <main>
         <h1>JS-conditions</h1>
         <h2>If, If....Else & Nested IF....Else Condition</h2>

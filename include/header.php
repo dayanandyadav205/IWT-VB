@@ -18,7 +18,7 @@ $email = $_SESSION['email'];
 <body>
     <!-- This is header section -->
     <div style="width: 100%; text-align: right;">
-        <?php echo $_SESSION['email']; ?></h1>
+        <h2><?php echo $_SESSION['email']; ?></h2>
     </div>
     <header>
         <div>
@@ -45,7 +45,7 @@ $email = $_SESSION['email'];
                 <ul class="dropdown-menu">
                     <li><a href="/HTML_Topics/text_formatting.php" target="_top">HTML Text Formatting</a></li>
                     <li><a href="/HTML_Topics/fonts.php">Fonts</a></li>
-                    <li><a href="/HTML_Topics/colors.php">Colors</a></li>
+                    <li><a href="/HTML_Topics/color.php">Colors</a></li>
                     <li><a href="/HTML_Topics/hyperlinks.php">Hyperlinks</a></li>
                     <li><a href="/HTML_Topics/lists.php">Lists</a></li>
                     <li><a href="/HTML_Topics/table.php">Tables</a></li>
@@ -53,7 +53,7 @@ $email = $_SESSION['email'];
                     <li><a href="/HTML_Topics/forms.php">Forms</a></li>
                     <li><a href="/HTML_Topics/XHTML.php">XHTML</a></li>
                     <li><a href="/HTML_Topics/meta.php">Meta tags</a></li>
-                    <li><a href="/HTML_Topics/character-entities.php">Character Entities</a></li>
+                    <li><a href="/HTML_Topics/ch-entities.php">Character Entities</a></li>
                     <li><a href="/HTML_Topics/iframe.php">Iframe/Frameset</a></li>
                     <li><a href="/HTML_Topics/website-structure.php">Website Structure</a></li>
                     <li><a href="/HTML_Topics/browser-architecture.php">Web Browser Architecture</a></li>
@@ -64,7 +64,7 @@ $email = $_SESSION['email'];
                     <li><a href="/CSS_topics/selectors.php">CSS Selectors</a></li>
                     <li><a href="/CSS_topics/bgimages.php">Background images</a></li>
                     <li><a href="/CSS_topics/colors.php">Colours and properties</a></li>
-                    <li><a href="/CSS_topics/fonts.php">Font properties and text formatting</a></li>
+                    <li><a href="/CSS_topics/fonts & Text.php">Font properties and text formatting</a></li>
                     <li><a href="/CSS_topics/borderbox.php">Borders and Boxes</a></li>
                     <li><a href="/CSS_topics/positions.php">CSS The position Property</a></li>
                 </ul>
@@ -76,10 +76,11 @@ $email = $_SESSION['email'];
                     <li><a href="/JS_Topics/JS-Intro.php">JS Introduction</a></li>
                     <li><a href="/JS_Topics/JS-variables.php">JS Variables</a></li>
                     <li><a href="/JS_Topics/JS-conditions.php">JS Conditions</a></li>
+                    <li><a href="/JS_Topics/Js-Functions.php">JS Functions</a></li>
                     <li><a href="/JS_Topics/JS-loops.php">JS Loops</a></li>
                     <li><a href="/JS_Topics/JS-Objects.php">JS-Objects</a></li>
-                    <li><a href="/JS_Topics/DOM_manipulation.php">DOM Manipulation</a></li>
-                    <li><a href="/JS_Topics/form-validation.php">Form Validation</a></li>
+                    <li><a href="/JS_Topics/dom-manipulation.php">DOM Manipulation</a></li>
+                    <li><a href="/JS_Topics/validation.php">Form Validation</a></li>
                     <li><a href="/JS_Topics/DHTML.php">DHTML</a></li>
                     <li><a href="/JS_Topics/events.php">JS Events</a></li>
                 </ul>

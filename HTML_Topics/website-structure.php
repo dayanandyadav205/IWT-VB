@@ -30,17 +30,16 @@
         <h1>Standard website directory structure</h1>
         <pre>
         my-website/ — The root project folder that holds all files for the site.
-1. index.html & about.html — Top-level web pages. index.html acts as the default homepage when visitors open the site, while about.html is a secondary page.
-2. css/style.css — Contains the Cascading Style Sheets (CSS) responsible for the visual layout, colors, and typography across the site.
-3. js/main.js — Stores JavaScript files that add interactive features and dynamic client-side behavior.
-4. images/ — Holds visual media assets, such as logo.svg for site branding and hero.jpg for main banner graphics.
-5. includes/ — Stores reusable server-side PHP fragments (header.php and footer.php). Instead of rewriting the navigation bar or footer on every page, these files can be injected wherever needed.
+            1. index.html & about.html — Top-level web pages. index.html acts as the default homepage when visitors open the site, while about.html is a secondary page.
+            2. css/style.css — Contains the Cascading Style Sheets (CSS) responsible for the visual layout, colors, and typography across the site.
+            3. js/main.js — Stores JavaScript files that add interactive features and dynamic client-side behavior.
+            4. images/ — Holds visual media assets, such as logo.svg for site branding and hero.jpg for main banner graphics.
+            5. includes/ — Stores reusable server-side PHP fragments (header.php and footer.php). Instead of rewriting the navigation bar or footer on every page, these files can be injected wherever needed.
     
-Because the includes/ folder uses .php files (header.php and footer.php), your top-level pages (index.html and about.html) would normally need to be saved with a .php extension (e.g., index.php, about.php) and run on a PHP-enabled server for include statements to execute properly
+      Because the includes/ folder uses .php files (header.php and footer.php), your top-level pages (index.html and about.html) would normally need to be saved with a .php extension (e.g., index.php, about.php) and run on a PHP-enabled server for include statements to execute properly
 
 </pre>
 
-        <h3>For more details please download PPT of Unit-II from <a href="/downloads.php">Downloads</a> </h3>
 
 
     </main>
