@@ -73,8 +73,15 @@ nav ul a:hover {
 .dropdown-menu {
     display: none;
     position: absolute;
-    width: 250%;
-    background-color: navy;
+    width: 300%;
+    background-color: #0F172A;
+    max-height: 80vh;
+    /* Prevents dropdown from going past the bottom of the screen */
+    overflow-y: auto;
+    /* Enables vertical scrolling for items 14+ */
+    overflow-x: hidden;
+    /* Prevents horizontal scrollbar */
+    z-index: 1001;
 }
 
 
@@ -87,7 +94,7 @@ nav ul a:hover {
 }
 
 aside {
-    flex: 30%;
+    flex: 20%;
     /* padding-top: 20px;
     padding-left: 20px;
     padding-right: 20px;
@@ -105,7 +112,7 @@ aside .myintro {
     background-color: #060845;
     color: white;
     text-align: justify;
-    border: 2px solid red;
+    /* border: 2px solid red; */
     padding: inherit;
 }
 
@@ -124,33 +131,8 @@ aside img {
 
 }
 
-.noteBtn {
-    width: 200px;
-    height: 50px;
-    background-color: orange;
-    border-radius: 40%;
-    margin-left: 900px;
-    position: fixed;
-    top: 10;
-    font-size: 20px;
-}
-
-.noteBtn a {
-    color: white;
-}
-
-/* .parent {
-    position: relative;
-} */
-
-.child {
-    /* position: absolute; */
-    background-color: red;
-    color: white;
-    /* font-size: 30px; */
-    margin-left: 1080px;
-    border-radius: 50%;
-    margin-top: -40px;
+main{
+    flex: 80%;
 }
 
 main .iwt5 {

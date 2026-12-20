@@ -23,6 +23,7 @@ Devi Group of Institutions (CDGI) in Indore, India.">
 <body>
     <!-- Header Section -->
     <?php include './include/header.php'; ?>
+    
     <!-- Aside + main section -->
     <div class="Aside-Main">
         <aside>
@@ -43,10 +44,9 @@ Devi Group of Institutions (CDGI) in Indore, India.">
 
 
         <main>
-            <div class="noteBtn">
+            <!-- <div class="noteBtn">
                 <a href="/contact.php"> Contact Us to Enroll in the course</a>
-
-            </div>
+            </div> -->
             <div class="iwt5">
                 <img src="images/nba.png" alt="CDGI Image">
                 <h1>IWT5</h1>
@@ -59,9 +59,9 @@ Devi Group of Institutions (CDGI) in Indore, India.">
             </div>
             <h3>Core Technologies</h3>
             <div class="parent">
-                <div class="child">
+                <!-- <div class="child">
                     <p>Done</p>
-                </div>
+                </div> -->
                 <h4>HTML (HyperText Markup Language)</h4>
                 <p>The structural backbone of the web. HTML is used to define and arrange elements on a webpage, such as
                     paragraphs, headers, links, and forms.</p>
