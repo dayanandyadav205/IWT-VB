@@ -24,7 +24,8 @@ if (isset($_POST['login'])) {
 
     if ($row = mysqli_fetch_assoc($result)) {
         // Note: Use password_verify($password, $row['password']) if passwords are hashed on signup
-        if ($password === $row['password']) {
+        if (password_verify($password, $row['password'])) {
+            session_regenerate_id(true); // Prevents session fixation attacks
             $_SESSION['email'] = $email;
 
             if (isset($_POST['remember'])) {

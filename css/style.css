@@ -167,11 +167,6 @@ footer p {
 
 @media(max-width:768px) {
 
-    body img {
-        width: 20%;
-        height: 20%;
-    }
-
     header {
         display: flex;
         flex-direction: column;
@@ -234,6 +229,5 @@ footer p {
 
     footer {
         text-align: center;
-        font-size: 60%;
     }
 }

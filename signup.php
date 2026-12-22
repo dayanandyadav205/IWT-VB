@@ -6,7 +6,7 @@ if (isset($_POST['signup'])) {
     $fname = $_POST['fname'];
     $lname = $_POST['lname'];
     $email = $_POST['email'];
-    $password = $_POST['password'];
+    $password = password_hash($_POST['password'], PASSWORD_DEFAULT);
 
     $filename = $_FILES["uploadimage"]["name"];
     $tempname = $_FILES["uploadimage"]["tmp_name"];
@@ -42,7 +42,7 @@ if (isset($_POST['signup'])) {
         }
 
         input {
-            font-size: 25px;
+            font-size: 20px;
         }
     </style>
 </head>
@@ -66,7 +66,7 @@ if (isset($_POST['signup'])) {
 
                 <br><br><input type="password" name="cpassword" placeholder="Confirm Password" required>
 
-                <br><br><label for="uploadimage" style="font-size: 20px;">Upload Profile Image:</label>
+                <br><br><label for="uploadimage" style="font-size: 18px;">Upload Profile Image:</label>
                 <input type="file" name="uploadimage" accept="image/*" required>
 
                 <br><br><input type="submit" name="signup" value="Signup">
