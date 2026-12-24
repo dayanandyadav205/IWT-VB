@@ -16,8 +16,7 @@
     <?php
     $host = "localhost";
     $user = "root";
-    $password = "12345";
-
+   $password = 'Xyz@123';
     // Create connection
     $conn = mysqli_connect($host, $user, $password);
 

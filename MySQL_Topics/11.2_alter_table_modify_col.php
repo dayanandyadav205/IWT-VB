@@ -15,7 +15,7 @@
 
         <?php
         mysqli_report(MYSQLI_REPORT_OFF);
-        $conn = new mysqli("localhost", "root", "12345", "my_db");
+        $conn = new mysqli("localhost", "root", "Abc@12345678", "my_db");
 
         // Example: Changing 'name' from VARCHAR(100) to VARCHAR(200) NOT NULL
         $query = "ALTER TABLE users MODIFY COLUMN name VARCHAR(200) NOT NULL";

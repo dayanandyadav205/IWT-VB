@@ -23,7 +23,7 @@ Devi Group of Institutions (CDGI) in Indore, India.">
 <body>
     <!-- Header Section -->
     <?php include './include/header.php'; ?>
-    
+
     <!-- Aside + main section -->
     <div class="Aside-Main">
         <aside>
@@ -39,16 +39,14 @@ Devi Group of Institutions (CDGI) in Indore, India.">
                 <a href="https://github.com/dayanandyadav205"><img src="images/github.jpg" alt=""></a>
             </div>
 
-
         </aside>
-
 
         <main>
             <!-- <div class="noteBtn">
                 <a href="/contact.php"> Contact Us to Enroll in the course</a>
             </div> -->
             <div class="iwt5">
-                <img src="images/nba.png" alt="CDGI Image">
+                <img src="/images/iwt5.jpg" alt="CDGI Image">
                 <h1>IWT5</h1>
                 <p>
                     IWT5 is an educational web development and programming resource platform created by Dayanand Yadav,

@@ -15,7 +15,7 @@
 
         <?php
         mysqli_report(MYSQLI_REPORT_OFF);
-        $conn = new mysqli("localhost", "root", "12345", "my_db");
+        $conn = new mysqli("localhost", "root", "Abc@12345678", "my_db");
 
         $query = "ALTER TABLE users DROP COLUMN phone";
         $data = mysqli_query($conn, $query);

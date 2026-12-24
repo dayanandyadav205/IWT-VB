@@ -19,26 +19,21 @@ if (isset($_COOKIE['remember_token'])) {
     ]);
 }
 
-// 3. Clear session variables and expire the PHPSESSID cookie
+// 3. Clear session variables
 $_SESSION = [];
-
-if (ini_get("session.use_cookies")) {
-    $params = session_get_cookie_params();
-    setcookie(session_name(), '', [
-        'expires'  => time() - 42000,
-        'path'     => $params["path"],
-        'domain'   => $params["domain"],
-        'secure'   => $params["secure"],
-        'httponly' => $params["httponly"],
-        'samesite' => $params["samesite"] ?? 'Lax'
-    ]);
-}
 
 // 4. Destroy the server-side session
 session_destroy();
 
 // 5. Prevent back-button caching and redirect to login
 header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
-header("Pragma: no-cache"); //Pragma is an old HTTP/1.0 header field used to pass special instructions to browsers and intermediate proxy servers
+//• no-store: The strongest directive; tells the browser never to save any copy of the response to disk or memory.
+//• no-cache: Forces the browser to revalidate with the server before using a cached copy (included as a fallback for older HTTP/1.0 caches).
+//• must-revalidate: Prohibits caches from serving stale content under any circumstances if validation fails.
+//• max-age=0: Marks the response as immediately expired (0 seconds old).
+
+header("Pragma: no-cache"); 
+//Pragma is an old HTTP/1.0 header field used to pass special instructions to browsers and intermediate proxy servers
+
 header("Location: login.php");
 exit();

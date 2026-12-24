@@ -14,7 +14,7 @@
         <h2>Retrieves and displays a clean list of custom databases, excluding MySQL system databases.</h2>
 
         <?php
-        $conn = new mysqli("localhost", "root", "12345");
+        $conn = new mysqli("localhost", "root", "Xyz@123");
 
         if ($conn->connect_error) {
             die("Connection failed: " . $conn->connect_error);

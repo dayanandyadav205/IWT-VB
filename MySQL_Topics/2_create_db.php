@@ -14,9 +14,9 @@
     <h2>If you haven't created a database yet, connect without specifying a $dbname and run the CREATE DATABASE command.</h2>
 
     <?php
-    $conn = new mysqli("localhost", "root", "12345");
+    $conn = new mysqli("localhost", "root", "Xyz@123");
 
-    $query = "CREATE DATABASE IF NOT EXISTS my_db";
+    $query = "CREATE DATABASE IF NOT EXISTS my_db_new";
     $data = mysqli_query($conn, $query);
     if ($data) {
         echo "Database created successfully";

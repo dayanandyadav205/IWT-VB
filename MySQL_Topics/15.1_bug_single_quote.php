@@ -13,7 +13,7 @@
     <h2>Because single quotes mark the start and end of text in SQL, putting O'Connor directly into the query creates three single quotes and breaks the syntax:</h2>
     <?php
     mysqli_report(MYSQLI_REPORT_OFF);
-    $conn = new mysqli("localhost", "root", "12345", "my_db");
+    $conn = new mysqli("localhost", "root", "Abc@12345678", "my_db");
 
     $name = "O'Connor";
     $email = "oconnor@example.com";

@@ -14,7 +14,7 @@
         <h2>Removes existing records from a table based on a condition.</h2>
 
         <?php
-        $conn = new mysqli("localhost", "root", "12345", "my_db");
+        $conn = new mysqli("localhost", "root", "Abc@12345678", "my_db");
 
         $query = "DELETE FROM users WHERE id = 13";
 

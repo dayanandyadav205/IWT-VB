@@ -17,7 +17,7 @@
     <?php
     mysqli_report(MYSQLI_REPORT_OFF); // <-- FIX: Prevents fatal crash
 
-    $conn = new mysqli("localhost", "root", "12345", "my_db");
+    $conn = new mysqli("localhost", "root", "Abc@12345678", "my_db");
 
     $query = "SELECT * FROM wrong_table";
     $result = mysqli_query($conn, $query); // <-- Returns false instead of crashing

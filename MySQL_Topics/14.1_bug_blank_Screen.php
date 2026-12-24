@@ -15,7 +15,7 @@
         <h2>Output on screen: (Completely blank white page)</h2>
     </main>
     <?php
-    $conn = new mysqli("localhost", "root", "12345", "my_db");
+    $conn = new mysqli("localhost", "root", "Abc@12345678", "my_db");
 
     // Query fails because 'wrong_table' does not exist
     $query = "SELECT * FROM wrong_table";

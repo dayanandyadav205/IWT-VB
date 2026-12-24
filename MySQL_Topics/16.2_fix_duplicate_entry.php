@@ -25,7 +25,7 @@
 
         <?php
         mysqli_report(MYSQLI_REPORT_OFF); // Prevents fatal crash on duplicate entry
-        $conn = new mysqli("localhost", "root", "12345", "my_db");
+        $conn = new mysqli("localhost", "root", "Abc@12345678", "my_db");
 
         if (isset($_POST['register'])) {
             $name = $_POST['name'];

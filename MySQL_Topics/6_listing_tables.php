@@ -14,7 +14,7 @@
         <h2>Retrieves and displays all table names inside the selected database.</h2>
 
         <?php
-        $conn = new mysqli("localhost", "root", "12345", "my_db");
+        $conn = new mysqli("localhost", "root", "Xyz@123", "my_db_new");
 
         if ($conn->connect_error) {
             die("Connection failed: " . $conn->connect_error);

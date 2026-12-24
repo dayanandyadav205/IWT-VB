@@ -13,7 +13,7 @@
     <h2>Prepared statements separate the SQL command from the data completely (? placeholders), making apostrophes and SQL injection attacks impossible:</h2>
     <?php
     mysqli_report(MYSQLI_REPORT_OFF);
-    $conn = new mysqli("localhost", "root", "12345", "my_db");
+    $conn = new mysqli("localhost", "root", "Abc@12345678", "my_db");
 
     $name = "O'Connor";
     $email = "oconnor@example.com";

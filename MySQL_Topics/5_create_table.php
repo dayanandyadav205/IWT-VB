@@ -14,11 +14,12 @@
     <h2>Defines the columns and data types for storing records.</h2>
 
     <?php
-    $conn = new mysqli("localhost", "root", "12345", "my_db");
-    $query = "CREATE TABLE IF NOT EXISTS users
+    $conn = new mysqli("localhost", "root", "Xyz@123", "my_db_new");
+    $query = "CREATE TABLE IF NOT EXISTS users1
     (id INT AUTO_INCREMENT PRIMARY KEY, 
     name VARCHAR(100) NOT NULL, 
-    email VARCHAR(100) UNIQUE NOT NULL)";
+    email VARCHAR(100) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL)";
 
     $data = mysqli_query($conn, $query);
     if ($data) {
